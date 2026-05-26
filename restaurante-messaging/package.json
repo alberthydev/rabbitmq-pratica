@@ -1,0 +1,16 @@
+{
+  "name": "restaurante-messaging",
+  "version": "1.0.0",
+  "description": "",
+  "main": "cliente_app.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "amqplib": "^2.0.1"
+  }
+}
